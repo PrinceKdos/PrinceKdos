@@ -74,8 +74,8 @@ My goal is to keep growing as a developer and create useful, reliable digital so
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PrinceKdos&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=PrinceKdos&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most used languages" />
+  <img src="https://img.shields.io/github/followers/PrinceKdos?style=for-the-badge&logo=github&label=Followers&color=0EA5E9" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/PrinceKdos?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=0EA5E9" alt="GitHub stars" />
 </div>
 
 <div align="center">
