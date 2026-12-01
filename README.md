@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Koffi+St%C3%A9phane+DOSSA;Software+Developer+in+the+making;Building+web+and+mobile+applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=St%C3%A9phane+Koffi+DOSSA;Software+Developer+in+the+making;Building+web+and+mobile+applications" alt="Typing SVG" />
 
   <h3>Software Developer in Training · SIL Student · Benin</h3>
 
