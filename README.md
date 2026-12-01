@@ -26,7 +26,7 @@
 
 ## About Me
 
-I'm **Koffi Stéphane DOSSA**, a student in **Systèmes Informatiques et Logiciels (SIL)** with a strong interest in software engineering and digital technologies.
+I'm **Stéphane Koffi DOSSA**, a student in **Systèmes Informatiques et Logiciels (SIL)** with a strong interest in software engineering and digital technologies.
 
 - Studying software development and computer systems.
 - Exploring web and mobile application development.
